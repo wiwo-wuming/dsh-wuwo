@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="pm-ico-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c1d95"/>
+      <stop offset="0.55" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="pm-ico-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5d0fe" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f5d0fe" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="34" rx="11" fill="url(#pm-ico-bg)"/>
+  <circle cx="18" cy="18" r="13" fill="url(#pm-ico-glow)" opacity="0.45"/>
+  <path d="M18 18c-2.6-3.6-5.1-5.4-7.9-5.4a5.4 5.4 0 0 0 0 10.8c2.8 0 5.3-1.8 7.9-5.4Zm0 0c2.6 3.6 5.1 5.4 7.9 5.4a5.4 5.4 0 0 0 0-10.8c-2.8 0-5.3 1.8-7.9 5.4Z" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="9.2" cy="12.4" r="1" fill="#f5d0fe"/>
+  <circle cx="28.4" cy="10.8" r="0.8" fill="#ffffff" opacity="0.9"/>
+  <circle cx="26.6" cy="26" r="1.1" fill="#f0abfc"/>
+  <circle cx="6.4" cy="24.6" r="0.7" fill="#ffffff" opacity="0.85"/>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "name": "@local/dsh-persistent-mode",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Codex-style persistent mode (/persistent) with a purple particle power slider for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT AND Apache-2.0",
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check followup.js && node --check next-selection.js",
+    "test": "node --test test/*.test.js",
+    "test:unit": "node --test test/host.test.js test/client.test.js test/followup.test.js test/next-selection.test.js test/chat-presentation.test.js test/particles.test.js",
+    "test:browser": "node --test test/browser.test.js"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "followup.js",
+    "next-selection.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/screenshots",
+    "icon.svg",
+    "README.md",
+    "ACKNOWLEDGEMENTS.md",
+    "PARTICLE_DESIGN.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSES"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "jsdom": "^27.4.0",
+    "playwright": "^1.58.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.20.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wiwo-wuming/dsh-wuwo.git"
+  },
+  "homepage": "https://github.com/wiwo-wuming/dsh-wuwo#readme",
+  "bugs": {
+    "url": "https://github.com/wiwo-wuming/dsh-wuwo/issues"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+test-results/
+.env
+.env.*
+!.env.example
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
+
+# Local development reports and superseded screenshots
+/docs/*.md
+/docs/*.png
