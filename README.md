@@ -152,6 +152,6 @@ npm pack --dry-run
 
 本项目自行编写部分使用 [MIT License](LICENSE)。持续模式提示词的改编部分使用 Apache-2.0，具体来源、修改与许可见 [第三方声明](THIRD_PARTY_NOTICES.md)。第三方依赖按各自许可证使用。
 
-1.0.1 已重新编写粒子生成、路径采样与绘制，设计过程和范围见 [粒子实现记录](PARTICLE_DESIGN.md)。早期版本的实现仍保留在 Git 历史中。
+1.0.1 已重新编写粒子生成、路径采样与绘制，设计过程和范围见 [粒子实现记录](PARTICLE_DESIGN.md)。当前仓库从 1.0.3 版本的根提交开始，不包含早期版本的提交历史。
 
 设计参考和 OpenAI Codex 开源许可的适用范围见 [致谢与第三方说明](ACKNOWLEDGEMENTS.md)。
