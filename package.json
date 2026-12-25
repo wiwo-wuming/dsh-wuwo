@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-persistent-mode",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "description": "Codex-style persistent mode (/persistent) with a purple particle power slider for DeepSeek Harness.",
   "type": "module",
@@ -8,11 +8,11 @@
   "scripts": {
     "check": "node --check index.js && node --check client.js && node --check followup.js && node --check next-selection.js",
     "test": "node --test test/*.test.js",
-    "test:unit": "node --test test/host.test.js test/client.test.js test/followup.test.js test/next-selection.test.js test/chat-presentation.test.js test/particles.test.js",
+    "test:unit": "node --test test/host.test.js test/client.test.js test/followup.test.js test/next-selection.test.js test/chat-presentation.test.js test/particles.test.js test/compatibility.test.js",
     "test:browser": "node --test test/browser.test.js"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.3"
+    "dsh": "^0.3.0-rc.3 || ^0.4.0-alpha.1"
   },
   "exports": {
     ".": "./index.js",
